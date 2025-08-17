@@ -88,7 +88,7 @@
 
 [![VINDRIKTNING](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=Z4zTWqhuwpY)  <sup>**- Сборка и интеграция датчика IKEA VINDRIKTNING в умный дом Home Assistant**</sup>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/IKEA_VINDRIKTNING_Zigbee/tree/main/images) <sup>**- Gerber/BOM/схема для желающих самостоятельно изготовить данный датчик**</sup>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/IKEA_VINDRIKTNING_Zigbee/tree/main/files) <sup>**- Gerber/BOM/схема для желающих самостоятельно изготовить данный датчик**</sup>
 
 [![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/ikea-vindriktning2-zigbee) <sup>**- полный проект на EasyEDA**</sup>
 
